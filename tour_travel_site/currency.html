@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore World - Currency Convertor</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="holiday-tour-and-travel-service.jpg">
+</head>
+<body>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a class="active" href="currency.html">Currency Convertor</a></li>
+    <li><a href="packages.html">Packages</a></li>
+  </ul>
+
+  <div id="converter">
+    <label>Amount:</label>
+    <input type="number" id="amount" placeholder="Enter Amount">
+
+    <br>
+
+    <label>From:</label>
+    <select id="fromCurrency">
+      <option>USD</option><option>EUR</option><option>GBP</option><option>INR</option>
+    </select>
+
+    <label>To:</label>
+    <select id="toCurrency">
+      <option>USD</option><option>EUR</option><option>GBP</option><option>INR</option>
+    </select>
+
+    <br>
+    <button onclick="convertCurrency()">Convert</button>
+
+    <h2 id="result"></h2>
+  </div>
+
+  <script>
+    const rates = {
+      USD:{EUR:0.92, GBP:0.77, INR:84.05},
+      EUR:{USD:1.09, GBP:0.84, INR:91.23},
+      GBP:{USD:1.30, EUR:1.20, INR:109.10},
+      INR:{USD:0.012, EUR:0.011, GBP:0.0092}
+    };
+
+    function convertCurrency() {
+      let amount = Number(document.getElementById("amount").value);
+      let from = fromCurrency.value;
+      let to = toCurrency.value;
+
+      if (from === to)
+        return result.innerText = `Converted Amount: ${amount} ${to}`;
+
+      let converted = amount * rates[from][to];
+      result.innerText = `Converted Amount: ${converted.toFixed(2)} ${to}`;
+    }
+  </script>
+
+</body>
+</html>

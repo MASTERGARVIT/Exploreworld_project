@@ -1,0 +1,124 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("holiday-tour-and-travel-service.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+/* NAVBAR */
+ul {
+  list-style-type: none;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.75);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 0;
+  z-index: 1000;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+li a:hover:not(.active) {
+  background-color: #04aa6d;
+}
+
+.active {
+  background-color: #04aa6d;
+}
+
+section {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+/* HOME PAGE */
+.destinations, .tours, .testimonials, .packages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.destination, .tour, .testimonial, .package {
+  background: rgba(255, 255, 255, 0.9);
+  color: black;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.destination img, .package img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.dub{
+  color: rgb(237, 13, 13);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: large;
+  font-style: italic;
+}
+.sub{
+  background-color: wheat;
+}
+.cub{
+  background-color:white;
+  color: aliceblue;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding: 20px;
+}
+.bus{
+  background-color: rgb(107, 107, 199);
+  color: aliceblue;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  width: 90%;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  color: black;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* CURRENCY BOX */
+#converter {
+  align-content: center;
+  background: rgb(12, 186, 220);
+  color: rgb(7, 2, 14);
+  display: inline-block;
+  margin-top: 120px;
+  padding: 25px;
+  border-radius: 10px;
+}
